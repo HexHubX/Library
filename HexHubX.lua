@@ -36,7 +36,7 @@ local Library = {
 }
 
 local CONTAINER_SIZE = UDim2.new(0.42, 0, 0.42, 0)
-local CONTAINER_SIZE_TOUCH = UDim2.new(0.9, 0, 0.75, 0)
+local CONTAINER_SIZE_TOUCH = UDim2.new(0.9, 0, 1, 0)
 local SHADOW_SIZE = UDim2.new(0.465, 0, 0.47, 0)
 local SHADOW_SIZE_TOUCH = UDim2.new(0.91, 0, 0.8, 0)
 local ELEMENT_HEIGHT = 40
