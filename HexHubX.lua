@@ -36,7 +36,7 @@ local Library = {
 }
 
 local CONTAINER_SIZE = UDim2.new(0.42, 0, 0.42, 0)
-local CONTAINER_SIZE_TOUCH = UDim2.new(0.9, 0, 1, 0)
+local CONTAINER_SIZE_TOUCH = UDim2.new(0.9, 0, 0.75, 0)
 local SHADOW_SIZE = UDim2.new(0.465, 0, 0.47, 0)
 local SHADOW_SIZE_TOUCH = UDim2.new(0.91, 0, 0.8, 0)
 local ELEMENT_HEIGHT = 40
@@ -106,6 +106,8 @@ local BaseColors = {
     SapphireSecondColor = Color3.fromRGB(17, 26, 65),
     Amethyst = Color3.fromRGB(59, 44, 94),
     AmethystSecondColor = Color3.fromRGB(49, 34, 85),
+    Red = Color3.fromRGB(88, 26, 30),
+    RedSecondColor = Color3.fromRGB(62, 18, 22),
 }
 
 local function buildTheme(p)
@@ -190,7 +192,19 @@ local Themes = {
         knob = Color3.fromRGB(140, 100, 210),
         overlay = Color3.fromRGB(20, 14, 35), btext = Color3.fromRGB(200, 180, 240),
     }),
+    Red = buildTheme({
+        base = BaseColors.Red, second = BaseColors.RedSecondColor,
+        container = Color3.fromRGB(44, 14, 18), line = Color3.fromRGB(115, 34, 42),
+        shadow = Color3.fromRGB(185, 38, 52),
+        selA = Color3.fromRGB(185, 38, 52), selB = Color3.fromRGB(120, 22, 32),
+        on = Color3.fromRGB(220, 50, 65),
+        chkA = Color3.fromRGB(185, 38, 52), chkB = Color3.fromRGB(239, 68, 84),
+        track = BaseColors.RedSecondColor, fill = Color3.fromRGB(195, 42, 56),
+        knob = Color3.fromRGB(245, 95, 108),
+        overlay = Color3.fromRGB(24, 6, 9), btext = Color3.fromRGB(255, 195, 200),
+    }),
 }
+
 
 local ColorMap = {
     Button = "buttoncolor",
